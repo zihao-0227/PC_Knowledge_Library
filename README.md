@@ -19,7 +19,7 @@ This repository explains and answers how a prospective college student can get s
 | **上网记**  | Introducing common browsers, search engines, and common internet concepts, as well as enhance online security awareness           |
 | **软件记**  | Introducing how to install, use, and uninstall software, as well as software recommendations                                      |
 | **维护记**  | Introducing common skills like reinstalling the system and cleaning up the C drive                                                |
-| **维修记**  | (Evaluating)                                                                                                                      |
+| **AI记**  | Introducing AI basic concepts and how to setting up your own Agent                                                                |
 
 > [!TIP] 
 > The article is continuously being updated, and the '子库规划' documents for each category show the future content direction of that category. Feel free to check back for updates!
